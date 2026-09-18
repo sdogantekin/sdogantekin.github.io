@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.sdogantekin.rabbithole",
+      "sha256_cert_fingerprints": [
+        "66:54:BB:20:1A:D9:D7:00:61:EC:FF:27:EA:44:14:AD:C3:59:27:61:75:CA:8A:12:D0:B8:57:81:E9:AB:98:9E",
+        "F0:13:9A:25:A4:D4:F9:5F:5E:4F:FE:FE:D6:EB:46:B3:A4:06:D0:1A:73:DD:5C:7A:4E:F6:DB:67:AF:49:8A:E2"
+      ]
+    }
+  }
+]
