@@ -1,0 +1,37 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "YHT66BYQFT.com.sdogantekin.rabbithole"
+        ],
+        "components": [
+          {
+            "/": "/rabbit-hole/d",
+            "?": {
+              "id": "?*"
+            }
+          },
+          {
+            "/": "/rabbit-hole/d/",
+            "?": {
+              "id": "?*"
+            }
+          },
+          {
+            "/": "/rabbit-hole/q",
+            "?": {
+              "id": "?*"
+            }
+          },
+          {
+            "/": "/rabbit-hole/q/",
+            "?": {
+              "id": "?*"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
